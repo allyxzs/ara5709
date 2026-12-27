@@ -1,0 +1,33 @@
+{
+ "n": 5709,
+ "name": "Old Photographs Curator",
+ "function": "old photographs curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#f1fa8c",
+ "layout": "shelf",
+ "port": 57090,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (old photographs)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"28\" width=\"76\" height=\"64\" rx=\"6\" fill=\"none\" stroke=\"#f1fa8c\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"48\" r=\"7\" fill=\"#f1fa8c\"/><path d=\"M24 86 l24-22 16 14 12-10 22 18\" fill=\"none\" stroke=\"#f1fa8c\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M34 104 h52\" stroke=\"#f1fa8c\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
